@@ -1,0 +1,10 @@
+{
+  "population_size": 50,
+  "generations": 200,
+  "tournament_size": 3,
+  "mutation_probability": 0.16666666666666666,
+  "sigma_start": 2.0,
+  "sigma_end": 0.01,
+  "first_seed": 0,
+  "runs": 20
+}
